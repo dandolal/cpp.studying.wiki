@@ -1,4 +1,5 @@
     class Heap {
+
         int* buffer_;
         int size_;
 
