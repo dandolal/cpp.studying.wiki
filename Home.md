@@ -1,9 +1,10 @@
-     `class Heap {
-    int* buffer_;
-    int size_;
+    class Heap {
+        int* buffer_;
+        int size_;
 
-    public:
+      public:
 
-   int getSize() const {
-
-}`
+        int getSize() const {
+            return size_;
+        }
+    }
